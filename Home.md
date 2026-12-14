@@ -20,7 +20,6 @@
 
 Install stable Rust and Git, then run the checked-in example from the repository root:
 
-
 ```sh
 git clone --depth 1 https://github.com/dilneiss/alr.git
 cd alr
@@ -28,7 +27,6 @@ cargo run --locked -p alr-cli --no-default-features --bin alr -- decisions --inp
 ```
 
 To open the web Playground:
-
 
 ```sh
 cargo run --release -p alr-cli -- playground --port 3000
@@ -38,21 +36,21 @@ Then visit http://localhost:3000. Read the [installation guide](https://github.c
 
 ## Documentation map
 
-The detailed, English-language documentation and screenshots are versioned with the source repository. Start with the page that matches your goal:
+Explore the guides below. Each link opens a page in this Wiki; the source files and screenshots are also versioned in the repository.
 
 | Topic | Guide |
 | --- | --- |
-| Project purpose and intended use | [Project overview](https://github.com/dilneiss/alr/blob/main/docs/wiki/01-project-overview.md) |
-| Workspace and runtime flow | [Architecture](https://github.com/dilneiss/alr/blob/main/docs/wiki/02-architecture.md) |
-| Installation and first decision | [Getting started](https://github.com/dilneiss/alr/blob/main/docs/wiki/03-getting-started.md) |
-| Screenshots and Playground walkthrough | [Playground guide](https://github.com/dilneiss/alr/blob/main/docs/wiki/04-playground-guide.md) |
-| REST, MCP, CLI, and typed decisions | [Decisions and APIs](https://github.com/dilneiss/alr/blob/main/docs/wiki/05-decisions-and-apis.md) |
-| Learning lifecycle and model governance | [Learning and models](https://github.com/dilneiss/alr/blob/main/docs/wiki/06-learning-and-models.md) |
-| SQLite, Qdrant, and retrieval | [Memory and data](https://github.com/dilneiss/alr/blob/main/docs/wiki/07-memory-and-data.md) |
-| Trust boundaries and permissions | [Security and safety](https://github.com/dilneiss/alr/blob/main/docs/wiki/08-security-and-safety.md) |
-| Accuracy, benchmarks, and release gates | [Evaluation and limits](https://github.com/dilneiss/alr/blob/main/docs/wiki/09-evaluation-and-limits.md) |
-| Operations, development, and storage hygiene | [Operations and development](https://github.com/dilneiss/alr/blob/main/docs/wiki/10-operations-and-development.md) |
-| Terms and common questions | [Glossary and FAQ](https://github.com/dilneiss/alr/blob/main/docs/wiki/11-glossary-and-faq.md) |
+| Project purpose and intended use | [Project overview](Project-overview) |
+| Workspace and runtime flow | [Architecture](Architecture) |
+| Installation and first decision | [Getting started](Getting-started) |
+| Screenshots and Playground walkthrough | [Playground guide](Playground-guide) |
+| REST, MCP, CLI, and typed decisions | [Decisions and APIs](Decisions-and-APIs) |
+| Learning lifecycle and model governance | [Learning and models](Learning-and-models) |
+| SQLite, Qdrant, and retrieval | [Memory and data](Memory-and-data) |
+| Trust boundaries and permissions | [Security and safety](Security-and-safety) |
+| Accuracy, benchmarks, and release gates | [Evaluation and limits](Evaluation-and-limits) |
+| Operations, development, and storage hygiene | [Operations and development](Operations-and-development) |
+| Terms and common questions | [Glossary and FAQ](Glossary-and-FAQ) |
 
 [Open the source documentation index](https://github.com/dilneiss/alr/tree/main/docs/wiki) · [Repository README](https://github.com/dilneiss/alr/blob/main/README.md) · [Playground tour GIF](https://github.com/dilneiss/alr/blob/main/static/alr-playground-tour.gif)
 
@@ -60,7 +58,7 @@ The detailed, English-language documentation and screenshots are versioned with 
 
 ALR does not guarantee 100% accuracy. The repository's V9.9.3 guidance records the mission as **IN_PROGRESS / NOT PROMOTED**. Its frozen qualification dated December 5, 2026 reported 23 measured gates (11 passing and 12 failing) plus 9 unmeasured gates. That snapshot also recorded 36.3% answer accuracy for ALR Decisions. These are historical, source-bound results—not a qualification of later code or every task.
 
-JEV-compatible request formats are an integration convenience; they do not establish equal semantic accuracy. Evaluate your own representative, held-out cases and keep application authorization separate from model output. See [Evaluation and limits](https://github.com/dilneiss/alr/blob/main/docs/wiki/09-evaluation-and-limits.md).
+JEV-compatible request formats are an integration convenience; they do not establish equal semantic accuracy. Evaluate your own representative, held-out cases and keep application authorization separate from model output. See [Evaluation and limits](Evaluation-and-limits).
 
 ## Contributing
 
